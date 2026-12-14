@@ -2,8 +2,8 @@
 <!--
   Brittany Smith
   CSD 340 Web Development with HTML and CSS
-  Module 7.2 Assignment
-  November 29, 2026
+  Module 10.2 Assignment
+  December 13, 2026
 -->
 <html lang="en">
 <head>
@@ -19,27 +19,34 @@
     </header>
 
     <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="hobbies.html">Hobbies</a>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active" aria-current="page">About</a>
+    <a href="hobbies.html">Hobbies</a>
     </nav>
 
      <main>
-        <section>
-            <h2>Her Background</h2>
-            <figure>
-                <img src="images/mainphoto.jpeg" alt="Portrait of Karen Garner" class="main-photo">
-                <figcaption>Karen Garner</figcaption>
-            </figure>
-            <p>
-                Karen Elaine Garner has built a life defined by
-                education, perseverance, creativity, and service.
-                Throughout her life, she has demonstrated a
-                commitment to helping others, overcoming
-                challenges, and continuing to grow personally
-                and professionally.
-            </p>
-        </section>
+<section>
+    <h2>Her Background</h2>
+
+    <!-- Display the portrait beside the biography -->
+    <div class="about-layout">
+        <figure>
+            <img src="images/mainphoto.jpeg"
+                 alt="Portrait of Karen Garner"
+                 class="main-photo">
+            <figcaption>Karen Garner</figcaption>
+        </figure>
+
+        <p>
+            Karen Elaine Garner has built a life defined by
+            education, perseverance, creativity, and service.
+            Throughout her life, she has demonstrated a
+            commitment to helping others, overcoming
+            challenges, and continuing to grow personally
+            and professionally.
+        </p>
+    </div>
+</section>
 
         <section>
             <h2>Her Education and Teaching Career</h2>

@@ -1,8 +1,8 @@
 /*
   Brittany Smith
   CSD 340 Web Development with HTML and CSS
-  Module 7.2 Assignment
-  November 29, 2026
+  Module 10.2 Assignment
+  December 13, 2026
 */
 
 body {
@@ -156,5 +156,43 @@ main a:hover {
 
     .image-gallery img {
         height: auto;
+    }
+}
+
+/* Highlight the current navigation page. */
+nav a.active {
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+/* Module 10.2: Display portrait beside biography */
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-layout figure {
+    flex: 0 0 35%;
+    margin: 0;
+}
+
+.about-layout img {
+    max-width: 100%;
+    height: auto;
+}
+
+.about-layout p {
+    flex: 1;
+}
+
+/* Stack content vertically on smaller screens */
+@media screen and (max-width: 600px) {
+    .about-layout {
+        flex-direction: column;
+    }
+
+    .about-layout figure {
+        width: 100%;
     }
 }
